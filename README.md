@@ -1,6 +1,6 @@
-# wam — Run Multiple WhatsApp Instances on Linux (Android in Docker)
+# wadock: Run Multiple WhatsApp Accounts on Linux (Android in Docker)
 
-Run **several WhatsApp accounts side by side on one Linux PC**. Each account lives in its own lightweight Android container (powered by [Redroid](https://github.com/remote-android/redroid-doc)) with its own phone number, login and storage. You register each one like on a normal phone (SMS or call code).
+The command is `wam`. Run **several WhatsApp accounts side by side on one Linux PC**. Each account lives in its own lightweight Android container (powered by [Redroid](https://github.com/remote-android/redroid-doc)) with its own phone number, login and storage. You register each one like on a normal phone (SMS or call code).
 
 ```bash
 wam create 1-5                          # make 5 Android instances (uses no RAM yet)
@@ -30,8 +30,8 @@ Instances you aren't using are *stopped* and use **zero RAM**, so you can create
 ## Quick start
 
 ```bash
-git clone https://github.com/evortech/whatsapp-multi-instance.git
-cd whatsapp-multi-instance
+git clone https://github.com/evortech/wadock.git
+cd wadock
 ./install.sh            # installs docker, adb, scrcpy + the wam command
 ```
 
